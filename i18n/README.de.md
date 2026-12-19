@@ -1,6 +1,6 @@
 <h2 align="center">ViBECHECK MOD LOADER LiTE</h2>
 
-<p align="center">Wähle dein HUD, passe die Beleuchtung an und räume die Menüs in Forza Horizon 6 auf.</p>
+<p align="center">Installiere und entferne Mods für Forza Horizon 6 auf dem PC, darunter das ViBECHECK-HUD und dunkle Menüs.</p>
 
 <p align="center">
   <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v2.1-alpha/VML-Lite-2.1-alpha-b219.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%202.1%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download"></a><br>
@@ -8,55 +8,52 @@
 </p>
 
 <p align="center">
-  <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/" title="Interaktive Tour"><img src="../images/hud/guide.png" width="100%" alt="HUD-Entwurf mit neun nummerierten Bereichen. JosheyJenkins fährt vor dir in die Kurve. Rechts hinter dir folgt imstarchaser im Coupé mit weißer GReddy-Lackierung."></a><br>
-  <sub>* Entwurf nach dem Vorbild des HUDs im Spiel. Anordnung und Effekte können abweichen.</sub>
+  <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><img src="../images/hud/guide.png" width="100%" alt="Neun Änderungen am HUD. JosheyJenkins fährt vor dem Soarer, imstarchaser folgt im weißen Nissan mit GReddy-Lackierung."></a><br>
+  <sub>* Nachbildung des Standard-HUDs. Nummern, Rahmen und das Logo in der Ecke gehören zur Anleitung.</sub>
 </p>
 
-<p align="center"><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><b>Interaktive Tour ↗</b></a> &nbsp; · &nbsp; <a href="../images/hud/guide.png">Originalgröße</a> &nbsp; · &nbsp; <a href="../docs/hud-layouts.md">Vier Layouts</a></p>
+<p align="center"><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><b>HUD erkunden ↗</b></a></p>
 
 <details>
-<summary><b>HUD im Überblick</b> &nbsp; 1–9</summary>
+<summary><b>Änderungen am HUD</b> &nbsp; 1–9</summary>
 
-1. [**Kompass**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#convoy-1 "Hier siehst du deine Fahrtrichtung.") — Hier siehst du deine Fahrtrichtung.
-2. [**Konvoi**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#convoy-2 "Sieh nach, wer in deinem Konvoi ist.") — Sieh nach, wer in deinem Konvoi ist.
-3. [**VIBELINK + COMMS**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#convoy-3 "Lege eine Route fest oder öffne den Schnellchat.") — Lege eine Route fest oder öffne den Schnellchat.
-4. [**Minikarte**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#convoy-4 "Folge der hellblauen Route an den beiden Konvoi-Markierungen vorbei.") — Folge der hellblauen Route an den beiden Konvoi-Markierungen vorbei.
-5. [**Drift-Radar**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#convoy-5 "Der türkise Pfeil zeigt auf imstarchaser rechts hinter dir.") — Der türkise Pfeil zeigt auf imstarchaser rechts hinter dir.
-6. [**Instrumente**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#convoy-6 "Lies Tempo, Gang und Drehzahl ab.") — Lies Tempo, Gang und Drehzahl ab.
-7. [**Namensschilder**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#convoy-7 "JosheyJenkins fährt als Erster in die Kurve.") — JosheyJenkins fährt als Erster in die Kurve.
-8. [**Skill-Feed**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#convoy-8 "Behalte Drift, Multiplikator und die Punkte deiner Skill-Kette im Blick.") — Behalte Drift, Multiplikator und die Punkte deiner Skill-Kette im Blick.
-9. [**Abstand nach hinten**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#convoy-9 "Je näher das weiße GReddy-Coupé kommt, desto heller leuchtet der Bogen.") — Je näher das weiße GReddy-Coupé kommt, desto heller leuchtet der Bogen.
+1. **Kompass** — Der dunklere Streifen macht die Fahrtrichtung besser lesbar. Norden ist violett markiert.
+2. **Kolonne** — Die Liste sitzt über der Karte. Ein Stern markiert die Kolonnenleitung. Dein Name erscheint in hellem Weiß.
+3. **GPS und Schnellchat** — VIBELINK GPS und FORZALINK COMMS stehen in zwei gleich breiten Zeilen über der Karte.
+4. **Minikarte** — Unter den Straßen ist das Gelände zu sehen. Der violette Pfeil zeigt deine Position, die mintgrünen Pfeile deine Kolonne.
+5. **Driftradar** — Das Radar über dem Tacho zeigt Autos in der Nähe. Der türkise Pfeil zeigt imstarchaser rechts hinter dir.
+6. **Instrumente** — Tempo, Gang und Drehzahl stehen auf einem Zifferblatt. Die Zahlen sind größer und die Teilstriche feiner.
+7. **Namensschilder** — Weiße Namen und kleine türkise Dreiecke ersetzen die großen Tafeln über den Autos der Kolonne.
+8. **Fähigkeiten** — Eine dunkle Kontur hebt die Punktzahl der Kette hervor. Beim Einlösen der Punkte bleibt eine Funkenspur.
+9. **Abstand nach hinten** — Der weiße Bogen leuchtet auf der Seite des herannahenden Autos. Je kleiner der Abstand, desto heller leuchtet er.
 
 </details>
 
 ## Schnellstart
 
-1. Schließe FH6. Entpacke [VML-Lite-2.1-alpha-b219.zip](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v2.1-alpha/VML-Lite-2.1-alpha-b219.zip) in einen eigenen Ordner.
-2. Starte `VML-Lite-2.1-alpha-b219.exe`, wähle deine Mods und drücke **APPLY**.
+<img align="right" width="38%" src="../images/vml-lite-b219.png" alt="VML Lite 2.1 Alpha b219 mit ausgewähltem VIBECHECK HUD und einer ausstehenden Änderung.">
+
+Zur Wahl stehen zwei HUDs mit fester Anordnung. Hier siehst du das **VIBECHECK HUD**.
+
+1. Schließe FH6 und entpacke die [ZIP-Datei](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v2.1-alpha/VML-Lite-2.1-alpha-b219.zip) in einen eigenen Ordner.
+2. Starte die EXE, wähle **VIBECHECK HUD** und klicke auf **APPLY 1 CHANGE**.
 3. Stelle die **HUD-Skalierung auf 66 %** und schiebe die Regler für **beide Sicherheitsbereiche ganz nach außen**.
+
+Fehlen die Instrumente oder das Radar? Aktiviere den Tacho und das Drift-Radar in FH6.
 
 > [!WARNING]
 > Wenn **Weather Fix** aktiv ist, kann FH6 abstürzen, sobald du das Wetter im Fotomodus auf **Default** zurückstellst.
 
+<br clear="right">
+
 <details>
 <summary><b>Mods, Updates und Deinstallation</b></summary>
 
-Wähle das Standard-HUD oder **GIRLFROMEUROPE** für ein pinkes HUD mit größerem Kartenausschnitt. Beleuchtung, Menüs und Verkehr kannst du einzeln umschalten. Videos setzen lokale Videopakete voraus. Ein Sternchen markiert Optionen, die im Spiel noch nicht getestet wurden.
-
-Fehlen die Instrumente oder das Radar? Aktiviere den Tacho und das Drift-Radar in FH6.
+**GIRLFROMEUROPE** ist die pinke Variante mit größerem Kartenausschnitt. Ein Sternchen markiert diese und weitere Optionen, die noch im Spiel getestet werden müssen. Beleuchtung, Menüs und Verkehr lassen sich einzeln aktivieren. Videos brauchen lokale Pakete.
 
 VML sichert alle Dateien, die es ersetzt. Lass bei Updates `VML-Lite.state.txt`, `VML-Lite backups` und `mods` im Ordner der EXE. Brich ab, wenn eine Backup-Warnung erscheint.
 
 Entferne das Häkchen bei einem Mod und drücke **APPLY**, um ihn rückgängig zu machen. Mit **Remove everything** entfernst du alle Mods.
-
-</details>
-
-<details>
-<summary><b>Technische Hinweise</b></summary>
-
-<p><a href="../docs/map-and-navigation.md">Karte</a> &nbsp; · &nbsp; <a href="../docs/gauges-and-feeds.md">Instrumente und Feeds</a> &nbsp; · &nbsp; <a href="../docs/menus-and-boot.md">Menüs</a> &nbsp; · &nbsp; <a href="../tools/">Werkzeuge</a> &nbsp; · &nbsp; <a href="../notes/">Notizen</a></p>
-
-<a href="../images/header.webp">ViBECHECK Night Cruise</a>
 
 </details>
 

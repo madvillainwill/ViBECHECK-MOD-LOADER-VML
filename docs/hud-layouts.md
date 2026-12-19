@@ -1,19 +1,8 @@
-# Four HUD layouts
+# HUD options in VML Lite 2.1 alpha
 
-[![Four mockups of the sunset drive with different instrument layouts](../images/hud-layouts.png)](../images/hud-layouts.png)
+Pick one HUD in the loader. Each uses a fixed layout. You can’t move or resize individual instruments in this version.
 
-\* Mockups based on the in-game HUD. Layout and effects may vary. VML Lite 2.1 alpha includes **VIBECHECK HUD** and **GIRLFROMEUROPE**.
+- **VIBECHECK HUD** is the standard preset shown in the [interactive guide](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/).
+- **GIRLFROMEUROPE** uses pink accents and a wider minimap view. The loader marks this preset with an asterisk because it still needs testing in the game.
 
-- **Convoy** keeps both drivers in view. The radar and white arc track the GReddy coupe behind you.
-- **Road Ahead** puts a wide map below the compass.
-- **Drift** separates the skill chain on the left from the drift zone score on the right.
-- **Cruise** leaves just the map and gauges.
-
-<details>
-<summary>Layout editor concept</summary>
-
-Start with a preset. Drag the map, radar or gauges, then use the arrow keys for small adjustments. Guides help align the edges. Preview the result, undo a move or reset the layout before applying it with FH6 closed.
-
-</details>
-
-[Interactive tour](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/) · [Back to VML Lite](../README.md)
+[Back to VML Lite](../README.md)
