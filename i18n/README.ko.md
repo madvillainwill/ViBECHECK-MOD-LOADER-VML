@@ -61,4 +61,4 @@ VML은 파일을 교체하기 전에 원본을 백업합니다. 업데이트할 
 
 <p align="center"><sub><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <b>한국어</b> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
-<p align="center"><sub><a href="mailto:will@vibecheckcarclub.net">버그 신고</a> &nbsp; · &nbsp; <a href="https://www.vibecheckcarclub.net">vibecheckcarclub.net</a><br>Playground Games, Xbox Game Studios, Microsoft와 무관한 비공식 팬 프로젝트입니다. 사용에 따른 책임은 본인에게 있습니다.</sub></p>
+<p align="center"><sub><a href="ROADMAP.ko.md">로드맵</a> &nbsp; · &nbsp; <a href="mailto:will@vibecheckcarclub.net">버그 신고</a> &nbsp; · &nbsp; <a href="https://www.vibecheckcarclub.net">vibecheckcarclub.net</a><br>Playground Games, Xbox Game Studios, Microsoft와 무관한 비공식 팬 프로젝트입니다. 사용에 따른 책임은 본인에게 있습니다.</sub></p>

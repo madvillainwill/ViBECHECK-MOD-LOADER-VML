@@ -61,4 +61,4 @@ Pour retirer un mod, décochez-le et cliquez sur **APPLY**. Pour tout retirer, c
 
 <p align="center"><sub><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <b>Français</b> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
-<p align="center"><sub><a href="mailto:will@vibecheckcarclub.net">Signaler un bug</a> &nbsp; · &nbsp; <a href="https://www.vibecheckcarclub.net">vibecheckcarclub.net</a><br>Projet de fan non officiel, sans lien avec Playground Games, Xbox Game Studios ou Microsoft. Utilisation à vos risques et périls.</sub></p>
+<p align="center"><sub><a href="ROADMAP.fr.md">Feuille de route</a> &nbsp; · &nbsp; <a href="mailto:will@vibecheckcarclub.net">Signaler un bug</a> &nbsp; · &nbsp; <a href="https://www.vibecheckcarclub.net">vibecheckcarclub.net</a><br>Projet de fan non officiel, sans lien avec Playground Games, Xbox Game Studios ou Microsoft. Utilisation à vos risques et périls.</sub></p>

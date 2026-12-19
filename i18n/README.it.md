@@ -61,4 +61,4 @@ Per rimuovere una mod, togli la spunta e premi **APPLY**. Per rimuoverle tutte, 
 
 <p align="center"><sub><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <b>Italiano</b> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
-<p align="center"><sub><a href="mailto:will@vibecheckcarclub.net">Segnala un problema</a> &nbsp; · &nbsp; <a href="https://www.vibecheckcarclub.net">vibecheckcarclub.net</a><br>Progetto amatoriale non ufficiale, senza legami con Playground Games, Xbox Game Studios o Microsoft. Usalo a tuo rischio.</sub></p>
+<p align="center"><sub><a href="ROADMAP.it.md">Piani di sviluppo</a> &nbsp; · &nbsp; <a href="mailto:will@vibecheckcarclub.net">Segnala un problema</a> &nbsp; · &nbsp; <a href="https://www.vibecheckcarclub.net">vibecheckcarclub.net</a><br>Progetto amatoriale non ufficiale, senza legami con Playground Games, Xbox Game Studios o Microsoft. Usalo a tuo rischio.</sub></p>

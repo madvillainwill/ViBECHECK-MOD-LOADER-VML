@@ -61,4 +61,4 @@ Mod のチェックを外して **APPLY** を押すと元に戻せます。す�
 
 <p align="center"><sub><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <b>日本語</b> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
-<p align="center"><sub><a href="mailto:will@vibecheckcarclub.net">不具合を報告</a> &nbsp; · &nbsp; <a href="https://www.vibecheckcarclub.net">vibecheckcarclub.net</a><br>非公式のファンプロジェクトです。Playground Games、Xbox Game Studios、Microsoft とは関係ありません。自己責任でご利用ください。</sub></p>
+<p align="center"><sub><a href="ROADMAP.ja.md">ロードマップ</a> &nbsp; · &nbsp; <a href="mailto:will@vibecheckcarclub.net">不具合を報告</a> &nbsp; · &nbsp; <a href="https://www.vibecheckcarclub.net">vibecheckcarclub.net</a><br>非公式のファンプロジェクトです。Playground Games、Xbox Game Studios、Microsoft とは関係ありません。自己責任でご利用ください。</sub></p>

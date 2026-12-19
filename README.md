@@ -61,4 +61,4 @@ Untick a mod and press **APPLY** to restore it, or choose **Remove everything**.
 
 <p align="center"><sub><b>English</b> · <a href="i18n/README.es.md">Español</a> · <a href="i18n/README.pt-BR.md">Português</a> · <a href="i18n/README.fr.md">Français</a> · <a href="i18n/README.de.md">Deutsch</a> · <a href="i18n/README.it.md">Italiano</a> · <a href="i18n/README.ja.md">日本語</a> · <a href="i18n/README.ko.md">한국어</a> · <a href="i18n/README.zh-CN.md">简体中文</a></sub></p>
 
-<p align="center"><sub><a href="mailto:will@vibecheckcarclub.net">Report a bug</a> &nbsp; · &nbsp; <a href="https://www.vibecheckcarclub.net">vibecheckcarclub.net</a><br>Unofficial fan project. No affiliation with Playground Games, Xbox Game Studios or Microsoft. Use at your own risk.</sub></p>
+<p align="center"><sub><a href="ROADMAP.md">Roadmap</a> &nbsp; · &nbsp; <a href="mailto:will@vibecheckcarclub.net">Report a bug</a> &nbsp; · &nbsp; <a href="https://www.vibecheckcarclub.net">vibecheckcarclub.net</a><br>Unofficial fan project. No affiliation with Playground Games, Xbox Game Studios or Microsoft. Use at your own risk.</sub></p>
