@@ -1,93 +1,67 @@
-<p align="center"><img src="../images/header.webp" width="100%" alt="ViBECHECK night cruise"></p>
+<h2 align="center">ViBECHECK MOD LOADER LiTE</h2>
 
-<h1 align="center">ViBECHECK MOD LOADER LiTE <sup>2.1 alpha</sup></h1>
-
-<p align="center"><b>为 Forza Horizon 6 打造的完整自定义 HUD、更简洁的菜单和真实的光照。一个小巧的安装程序，一键完成。</b></p>
+<p align="center">为 Forza Horizon 6 选择喜欢的 HUD，调整光照，让菜单更简洁。</p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v2.1-alpha/VML-Lite-2.1-alpha-b188.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%202.1%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="下载"></a>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v2.1-alpha/VML-Lite-2.1-alpha-b219.zip"><img src="https://img.shields.io/badge/DOWNLOAD-VML%20LITE%202.1%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="下载"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; b219</sub>
 </p>
-<p align="center"><sub>Xbox 应用 / Game Pass PC · Windows 10/11 · 支持任意分辨率和宽高比 · 无需安装，没有 DLL</sub></p>
 
-<p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <b>简体中文</b></p>
+<p align="center">
+  <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/" title="交互演示"><img src="../images/hud/guide.png" width="100%" alt="概念图用编号标出了 HUD 的九个区域。JosheyJenkins 在前方入弯，imstarchaser 驾驶着采用白色 GReddy 涂装的轿跑跟在你的右后方。"></a><br>
+  <sub>* 根据游戏内 HUD 制作的效果图。实际布局和特效可能有所不同。</sub>
+</p>
 
----
+<p align="center"><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><b>交互演示 ↗</b></a> &nbsp; · &nbsp; <a href="../images/hud/guide.png">查看原图</a> &nbsp; · &nbsp; <a href="../docs/hud-layouts.md">四种布局</a></p>
 
-## 功能
+<details>
+<summary><b>HUD 指南</b> &nbsp; 1–9</summary>
 
-| | |
-|---|---|
-| **HUD** | 使用 V 形车辆图标的清晰小地图、指南针、导航栏、车队列表、漂移雷达、纤细简洁的速度表、旁边显示 XP 和漂移分数的技能栏、干净的名字标签，以及清晰易读的遥测页面。另有热粉色版本（GIRLFROMEUROPE），小地图视角更远。 |
-| **Look** | 受 OLED 启发的简洁菜单和 3 行选车界面、真实光照、真实夜晚、无暗角、无动态模糊、快速动画。 |
-| **Game** | 拍照模式天气保持不变、空旷的道路、安静的启动、跳过嘉年华片段、快速转盘抽奖。 |
-| **Videos** | 车队开始画面、带提示的加载视频、旋转的加载标志。 |
+1. [**指南针**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#convoy-1 "查看行驶方向。") — 查看行驶方向。
+2. [**车队**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#convoy-2 "查看谁加入了车队。") — 查看谁加入了车队。
+3. [**VIBELINK + COMMS**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#convoy-3 "设置路线或打开快捷聊天。") — 设置路线或打开快捷聊天。
+4. [**小地图**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#convoy-4 "沿亮青色路线行驶，两个标记代表车队成员。") — 沿亮青色路线行驶，两个标记代表车队成员。
+5. [**漂移雷达**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#convoy-5 "蓝绿色箭头指向跟在你右后方的 imstarchaser。") — 蓝绿色箭头指向跟在你右后方的 imstarchaser。
+6. [**仪表盘**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#convoy-6 "查看车速、挡位和发动机转速。") — 查看车速、挡位和发动机转速。
+7. [**车手名牌**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#convoy-7 "JosheyJenkins 率先入弯。") — JosheyJenkins 率先入弯。
+8. [**技能栏**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#convoy-8 "查看漂移评级、倍率和技能链得分。") — 查看漂移评级、倍率和技能链得分。
+9. [**后方接近提示**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#convoy-9 "白色 GReddy 轿跑跟得越近，弧线就越亮。") — 白色 GReddy 轿跑跟得越近，弧线就越亮。
 
-每一项都有独立开关。勾选想要的内容，按 **APPLY**，取消勾选即可恢复原版。名称旁的小 <b>*</b> 表示尚未在游戏中测试。
+</details>
 
-## 截图
+## 快速上手
 
-全部在安装 HUD 后于游戏内拍摄。其他玩家的玩家代号已模糊处理。
-
-<p align="center"><a href="../images/hud/full-hud.jpg"><img src="../images/hud/full-hud.jpg" width="100%" alt="游戏中的完整 HUD"></a></p>
-<p align="center"><sub><b>完整 HUD</b> · 指南针、车队列表、VIBELINK 导航栏、小地图、漂移雷达和速度表</sub></p>
-
-<table>
-<tr>
-<td width="50%" align="center"><a href="../images/hud/minimap.jpg"><img src="../images/hud/minimap.jpg" alt="自定义小地图"></a><br><sub><b>自定义小地图</b> · 倾斜视角、V 形车辆、更干净的道路、清晰的图标</sub></td>
-<td width="50%" align="center"><a href="../images/hud/name-tags.jpg"><img src="../images/hud/name-tags.jpg" alt="名字标签"></a><br><sub><b>名字标签</b> · 小巧半透明，好友和车队成员用青色标记</sub></td>
-</tr>
-<tr>
-<td align="center"><a href="../images/hud/gauges.jpg"><img src="../images/hud/gauges.jpg" alt="速度表和漂移雷达"></a><br><sub><b>速度表和漂移雷达</b> · 纤细表盘，挡位旁显示 RPM x 1000，上方是雷达</sub></td>
-<td align="center"><a href="../images/hud/telemetry.jpg"><img src="../images/hud/telemetry.jpg" alt="遥测页面"></a><br><sub><b>遥测页面</b> · 方向盘、挡位图和九项实时数据集中在一个面板</sub></td>
-</tr>
-</table>
-
-<p align="center"><a href="../images/hud/skill-feed-night.jpg"><img src="../images/hud/skill-feed-night.jpg" width="100%" alt="技能栏和真实夜晚"></a></p>
-<p align="center"><sub><b>技能栏和真实夜晚</b> · 只靠车灯照明，分数在左上角</sub></p>
-
-## 工作原理
-
-- **直接使用游戏自己的文件。** 每个模组都只修改游戏现有的界面和配置文件，并复用游戏自身的素材。没有 DLL，不注入任何东西，不访问内存。
-- **不会丢失任何东西。** 每个被替换的文件都会先备份。取消勾选某个模组，或按 *Remove everything*，游戏就会完全恢复原样。
-- **任意分辨率，任意屏幕比例。** HUD 使用游戏自己的界面单位构建，并锚定在屏幕四角，因此会随分辨率缩放，从 1080p 到 4K 及以上。遥测页面、选车界面和指南针会在安装时按显示器的确切比例调整：16:9、16:10、21:9、32:9 以及介于其间的任何比例。
-- **对电脑负担小。** 加载器的动画标题是硬件解码的视频，在配置一般的电脑上也很流畅。
-
-## 后续版本计划
-
-整套模组中的每个颜色、尺寸、位置和时间都是一个简单的数值，与实现它的代码分开存放。后续版本会把这些数值做成加载器里可以自己选择的设置：
-
-- **固定小地图缩放。** 用一个滑块让小地图始终更近或更远。这是目前呼声最高的改动。
-- **更多用户选项。** 基于同样的数值，无需修改文件即可调整 HUD 部件和菜单的颜色、尺寸和位置。
-
-## 安装
-
-1. 关闭 Forza Horizon 6。
-2. 下载 **[VML-Lite-2.1-alpha-b188.zip](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v2.1-alpha/VML-Lite-2.1-alpha-b188.zip)**，解压后运行 `VML-Lite-2.1-alpha-b188.exe`。如果 Windows 弹出警告：*更多信息 → 仍要运行*。
-3. 勾选想要的内容，按 **APPLY**。
-4. 在游戏设置中：**HUD 缩放 66%**，安全区域**调到最外侧**。
+1. 关闭 FH6，将 [VML-Lite-2.1-alpha-b219.zip](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v2.1-alpha/VML-Lite-2.1-alpha-b219.zip) 解压到单独的文件夹中。
+2. 运行 `VML-Lite-2.1-alpha-b219.exe`，勾选想用的模组，点击 **APPLY**。
+3. 将 **HUD 缩放设为 66%**，把**两个安全区域滑块都拉到最外侧**。
 
 > [!WARNING]
-> **拍照模式天气：** 不要把天气控件向左移到 **Default**，否则游戏会崩溃。选择其他任何天气并保持不动即可。
+> 启用 **Weather Fix** 后，在拍照模式下将天气调回 **Default** 可能会导致 FH6 崩溃。
 
-## 文档
+<details>
+<summary><b>模组选择、更新与移除</b></summary>
 
-详细文档为英文。按文件逐项列出模组做出的每一处改动，原始值与新值并排对照：
+可选标准 HUD，或选用粉色的 **GIRLFROMEUROPE**，让小地图显示更大的范围。光照、菜单和车流可单独开关。播放视频需要本地视频包。带星号的选项尚未在游戏中测试。
 
-| | |
-|---|---|
-| [地图与导航](../docs/map-and-navigation.md) | 小地图、V 形图标、道路、指南针、车队列表、漂移雷达 · 255 处改动 |
-| [仪表与信息栏](../docs/gauges-and-feeds.md) | 速度表、转速表、遥测、技能栏、名字标签 · 165 处改动 |
-| [菜单与启动](../docs/menus-and-boot.md) | 菜单、选车界面、启动画面、启动流程、天气、视频 · 185 处改动 |
+看不到仪表盘或雷达？请在 FH6 设置中开启速度表和漂移雷达。
 
-我在制作过程中编写的工具，以及对游戏如何存储界面的研究：
+VML 会先备份原文件再进行替换。更新时，请将 `VML-Lite.state.txt`、`VML-Lite backups` 和 `mods` 保留在 EXE 所在的文件夹中。若出现备份警告，请停止操作。
 
-| | |
-|---|---|
-| [tools/](../tools/) | 游戏 ZIP 重新打包工具、BC7/BC1 纹理编解码器、FMOD 音频库工具、针对每个原版文件验证过的校验器、HUD 网格 |
-| [notes/](../notes/) | 游戏如何打包、缩放和绘制 HUD、地图与菜单，逐个文件整理 |
+取消勾选模组并点击 **APPLY** 即可还原。要移除所有模组，请选择 **Remove everything**。
+
+</details>
+
+<details>
+<summary><b>技术资料</b></summary>
+
+<p><a href="../docs/map-and-navigation.md">地图</a> &nbsp; · &nbsp; <a href="../docs/gauges-and-feeds.md">仪表盘与信息栏</a> &nbsp; · &nbsp; <a href="../docs/menus-and-boot.md">菜单</a> &nbsp; · &nbsp; <a href="../tools/">工具</a> &nbsp; · &nbsp; <a href="../notes/">笔记</a></p>
+
+<a href="../images/header.webp">ViBECHECK Night Cruise</a>
+
+</details>
 
 ---
 
-<p align="center"><sub><b>Alpha 版：</b>在我的电脑上每天都在用，但仍可能有粗糙之处。问题或建议：<a href="mailto:will@vibecheckcarclub.net">will@vibecheckcarclub.net</a><br>
-非官方粉丝项目，与 Playground Games、Xbox Game Studios 或 Microsoft 无关。使用风险自负。<br>
-<a href="https://www.vibecheckcarclub.net">vibecheckcarclub.net</a></sub></p>
+<p align="center"><sub><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <b>简体中文</b></sub></p>
+
+<p align="center"><sub><a href="mailto:will@vibecheckcarclub.net">报告问题</a> &nbsp; · &nbsp; <a href="https://www.vibecheckcarclub.net">vibecheckcarclub.net</a><br>本项目由玩家制作，属非官方项目，与 Playground Games、Xbox Game Studios 或 Microsoft 无关。使用风险自负。</sub></p>

@@ -1,93 +1,67 @@
-<p align="center"><img src="../images/header.webp" width="100%" alt="ViBECHECK night cruise"></p>
+<h2 align="center">ViBECHECK MOD LOADER LiTE</h2>
 
-<h1 align="center">ViBECHECK MOD LOADER LiTE <sup>2.1 alpha</sup></h1>
-
-<p align="center"><b>Un HUD personalizzato completo, menu più puliti e illuminazione realistica per Forza Horizon 6. Un piccolo installer, un clic.</b></p>
+<p align="center">Scegli il tuo HUD, regola l’illuminazione e semplifica i menu di Forza Horizon 6.</p>
 
 <p align="center">
-  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v2.1-alpha/VML-Lite-2.1-alpha-b188.zip"><img src="https://img.shields.io/badge/SCARICA-VML%20LITE%202.1%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Scarica"></a>
+  <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v2.1-alpha/VML-Lite-2.1-alpha-b219.zip"><img src="https://img.shields.io/badge/SCARICA-VML%20LITE%202.1%20ALPHA-A970FF?style=for-the-badge&logo=windows&logoColor=white" alt="Scarica"></a><br>
+  <sub>Windows 10/11 &nbsp; · &nbsp; Xbox app / PC Game Pass &nbsp; · &nbsp; b219</sub>
 </p>
-<p align="center"><sub>App Xbox / Game Pass PC · Windows 10/11 · qualsiasi risoluzione o formato · nessuna installazione, nessuna DLL</sub></p>
 
-<p align="center"><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <b>Italiano</b> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></p>
+<p align="center">
+  <a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/" title="Tour interattivo"><img src="../images/hud/guide.png" width="100%" alt="Concept dell’HUD con nove aree numerate. JosheyJenkins entra in curva davanti a te. Dietro di te, sulla destra, imstarchaser guida una coupé con la livrea bianca GReddy."></a><br>
+  <sub>* Simulazione dell’HUD di gioco. La disposizione e gli effetti possono variare.</sub>
+</p>
 
----
+<p align="center"><a href="https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/"><b>Tour interattivo ↗</b></a> &nbsp; · &nbsp; <a href="../images/hud/guide.png">Dimensioni originali</a> &nbsp; · &nbsp; <a href="../docs/hud-layouts.md">Quattro layout</a></p>
 
-## Funzionalità
+<details>
+<summary><b>Guida all’HUD</b> &nbsp; 1–9</summary>
 
-| | |
-|---|---|
-| **HUD** | Una minimappa nitida con auto a chevron, bussola, righe di navigazione, lista del convoglio, radar di drift, un tachimetro sottile e pulito, feed delle abilità con XP e punteggio di drift accanto, etichette dei nomi pulite e una pagina di telemetria leggibile. Disponibile anche in rosa (GIRLFROMEUROPE), con la minimappa più lontana. |
-| **Look** | Menu puliti ispirati agli OLED con selezione auto su 3 righe, illuminazione realistica, notti realistiche, niente vignettatura, niente motion blur, animazioni rapide. |
-| **Game** | Meteo della modalità foto che resta, strade vuote, avvio silenzioso, niente clip del festival, wheelspin rapidi. |
-| **Videos** | Schermata iniziale del club, video di caricamento con consigli, logo di caricamento rotante. |
+1. [**Bussola**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#convoy-1 "Controlla la direzione di marcia.") — Controlla la direzione di marcia.
+2. [**Convoglio**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#convoy-2 "Scopri chi si è unito al convoglio.") — Scopri chi si è unito al convoglio.
+3. [**VIBELINK + COMMS**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#convoy-3 "Imposta un percorso o apri la chat veloce.") — Imposta un percorso o apri la chat veloce.
+4. [**Minimappa**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#convoy-4 "Segui il percorso in ciano passando accanto ai due indicatori del convoglio.") — Segui il percorso in ciano passando accanto ai due indicatori del convoglio.
+5. [**Radar di drift**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#convoy-5 "La freccia turchese indica imstarchaser, che ti segue sulla destra.") — La freccia turchese indica imstarchaser, che ti segue sulla destra.
+6. [**Strumentazione**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#convoy-6 "Controlla la velocità, la marcia e i giri del motore.") — Controlla la velocità, la marcia e i giri del motore.
+7. [**Nomi dei piloti**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#convoy-7 "JosheyJenkins entra in curva in testa al gruppo.") — JosheyJenkins entra in curva in testa al gruppo.
+8. [**Feed delle abilità**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#convoy-8 "Segui il drift, il moltiplicatore e il punteggio della catena.") — Segui il drift, il moltiplicatore e il punteggio della catena.
+9. [**Prossimità posteriore**](https://madvillainwill.github.io/ViBECHECK-MOD-LOADER-VML/#convoy-9 "L’arco si illumina di più man mano che la coupé bianca GReddy si avvicina.") — L’arco si illumina di più man mano che la coupé bianca GReddy si avvicina.
 
-Ogni parte ha il suo interruttore. Spunta quello che vuoi, premi **APPLY**, togli la spunta per rimettere il gioco com'era. Un piccolo <b>*</b> accanto a un nome indica che non è ancora stato provato in gioco.
+</details>
 
-## Screenshot
+## Guida rapida
 
-Tutti fatti in gioco con l'HUD installato. I gamertag degli altri giocatori sono sfocati.
-
-<p align="center"><a href="../images/hud/full-hud.jpg"><img src="../images/hud/full-hud.jpg" width="100%" alt="L'HUD completo in gioco"></a></p>
-<p align="center"><sub><b>L'HUD completo</b> · bussola, lista del convoglio, righe di navigazione VIBELINK, minimappa, radar di drift e tachimetro</sub></p>
-
-<table>
-<tr>
-<td width="50%" align="center"><a href="../images/hud/minimap.jpg"><img src="../images/hud/minimap.jpg" alt="Minimappa personalizzata"></a><br><sub><b>Minimappa personalizzata</b> · telecamera inclinata, auto a chevron, strade più pulite, icone nitide</sub></td>
-<td width="50%" align="center"><a href="../images/hud/name-tags.jpg"><img src="../images/hud/name-tags.jpg" alt="Etichette dei nomi"></a><br><sub><b>Etichette dei nomi</b> · piccole e trasparenti, indicatori turchese per amici e convoglio</sub></td>
-</tr>
-<tr>
-<td align="center"><a href="../images/hud/gauges.jpg"><img src="../images/hud/gauges.jpg" alt="Tachimetro e radar di drift"></a><br><sub><b>Tachimetro e radar di drift</b> · quadrante sottile, RPM x 1000 accanto alla marcia, radar sopra</sub></td>
-<td align="center"><a href="../images/hud/telemetry.jpg"><img src="../images/hud/telemetry.jpg" alt="Pagina di telemetria"></a><br><sub><b>Pagina di telemetria</b> · volante, griglia del cambio e nove letture dal vivo in un pannello</sub></td>
-</tr>
-</table>
-
-<p align="center"><a href="../images/hud/skill-feed-night.jpg"><img src="../images/hud/skill-feed-night.jpg" width="100%" alt="Feed delle abilità e notti realistiche"></a></p>
-<p align="center"><sub><b>Feed delle abilità e notti realistiche</b> · i fari fanno il lavoro, punteggio in alto a sinistra</sub></p>
-
-## Come funziona
-
-- **Lavora dentro i file del gioco stesso.** Ogni mod modifica i file di interfaccia e di configurazione già presenti nel gioco e ne riutilizza le risorse. Niente DLL, niente iniezioni, nessun accesso alla memoria.
-- **Non si perde nulla.** Ogni file sostituito viene prima salvato. Togli la spunta a una mod, o premi *Remove everything*, e il gioco torna esattamente com'era.
-- **Qualsiasi risoluzione, qualsiasi formato.** L'HUD è costruito con le unità di interfaccia del gioco e ancorato agli angoli dello schermo, quindi si adatta alla tua risoluzione, da 1080p a 4K e oltre. Pagina di telemetria, selezione auto e bussola vengono adattate al formato esatto del tuo monitor durante l'installazione: 16:9, 16:10, 21:9, 32:9 e tutto ciò che sta in mezzo.
-- **Leggero per il tuo PC.** L'intestazione animata del loader è un video decodificato in hardware, quindi resta fluida anche su PC modesti.
-
-## Nelle prossime versioni
-
-Ogni colore, dimensione, posizione e tempo del pacchetto è un semplice valore, separato dal codice che lo fa funzionare. Le prossime versioni portano questi valori nel loader come impostazioni che scegli tu:
-
-- **Zoom fisso della minimappa.** Un cursore per tenere la minimappa sempre più vicina o più lontana. La modifica più richiesta finora.
-- **Più opzioni per l'utente,** dagli stessi valori: colori, dimensioni e posizioni degli elementi dell'HUD e dei menu, senza modificare file.
-
-## Installazione
-
-1. Chiudi Forza Horizon 6.
-2. Scarica **[VML-Lite-2.1-alpha-b188.zip](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v2.1-alpha/VML-Lite-2.1-alpha-b188.zip)**, estrailo ed esegui `VML-Lite-2.1-alpha-b188.exe`. Se Windows mostra un avviso: *Ulteriori informazioni → Esegui comunque*.
-3. Spunta quello che vuoi e premi **APPLY**.
-4. Nelle impostazioni del gioco: **scala HUD al 66%**, area sicura **al massimo**.
+1. Chiudi FH6. Estrai [VML-Lite-2.1-alpha-b219.zip](https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML/releases/download/v2.1-alpha/VML-Lite-2.1-alpha-b219.zip) in una cartella dedicata.
+2. Avvia `VML-Lite-2.1-alpha-b219.exe`, scegli le mod e premi **APPLY**.
+3. Imposta la **scala dell’HUD al 66%** ed **estendi al massimo entrambe le aree sicure**.
 
 > [!WARNING]
-> **Meteo della modalità foto:** non spostare mai il controllo del meteo a sinistra fino a **Default**, il gioco va in crash. Scegli qualsiasi altro meteo e lascialo così.
+> Con **Weather Fix** attivo, riportare il meteo della modalità foto su **Default** può causare la chiusura improvvisa di FH6.
 
-## Documentazione
+<details>
+<summary><b>Mod, aggiornamenti e rimozione</b></summary>
 
-La documentazione dettagliata è in inglese. Ogni modifica del pacchetto, file per file, con il valore originale accanto a quello nuovo:
+Scegli l’HUD standard oppure **GIRLFROMEUROPE** per un HUD rosa con una vista più ampia della mappa. Puoi regolare separatamente l’illuminazione, i menu e il traffico. I video richiedono pacchetti locali. L’asterisco indica un’opzione ancora da provare nel gioco.
 
-| | |
-|---|---|
-| [Mappa e navigazione](../docs/map-and-navigation.md) | minimappa, chevron, strade, bussola, lista del convoglio, radar di drift · 255 modifiche |
-| [Indicatori e feed](../docs/gauges-and-feeds.md) | tachimetro, contagiri, telemetria, feed delle abilità, etichette dei nomi · 165 modifiche |
-| [Menu e avvio](../docs/menus-and-boot.md) | menu, selezione auto, splash, avvio, meteo, video · 185 modifiche |
+Non vedi gli strumenti o il radar? Attiva il tachimetro e il radar di drift in FH6.
 
-Gli strumenti che ho costruito strada facendo e ciò che ho imparato su come il gioco conserva la sua interfaccia:
+VML crea una copia di sicurezza dei file che sostituisce. Quando aggiorni, tieni `VML-Lite.state.txt`, `VML-Lite backups` e `mods` nella stessa cartella del file EXE. Se compare un avviso relativo al backup, fermati.
 
-| | |
-|---|---|
-| [tools/](../tools/) | ricompattatore degli zip del gioco, codec di texture BC7/BC1, strumenti per i banchi FMOD, un validatore provato su ogni file originale, griglia dell'HUD |
-| [notes/](../notes/) | come il gioco impacchetta, scala e disegna HUD, mappa e menu, file per file |
+Per rimuovere una mod, togli la spunta e premi **APPLY**. Per rimuoverle tutte, scegli **Remove everything**.
+
+</details>
+
+<details>
+<summary><b>Note tecniche</b></summary>
+
+<p><a href="../docs/map-and-navigation.md">Mappa</a> &nbsp; · &nbsp; <a href="../docs/gauges-and-feeds.md">Strumenti e notifiche</a> &nbsp; · &nbsp; <a href="../docs/menus-and-boot.md">Menu</a> &nbsp; · &nbsp; <a href="../tools/">Strumenti di sviluppo</a> &nbsp; · &nbsp; <a href="../notes/">Note</a></p>
+
+<a href="../images/header.webp">ViBECHECK Night Cruise</a>
+
+</details>
 
 ---
 
-<p align="center"><sub><b>Alpha:</b> gira sul mio setup ogni giorno, ma aspettati qualche imperfezione. Bug o idee: <a href="mailto:will@vibecheckcarclub.net">will@vibecheckcarclub.net</a><br>
-Progetto amatoriale non ufficiale, non affiliato a Playground Games, Xbox Game Studios o Microsoft. Usalo a tuo rischio.<br>
-<a href="https://www.vibecheckcarclub.net">vibecheckcarclub.net</a></sub></p>
+<p align="center"><sub><a href="../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <b>Italiano</b> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a></sub></p>
+
+<p align="center"><sub><a href="mailto:will@vibecheckcarclub.net">Segnala un problema</a> &nbsp; · &nbsp; <a href="https://www.vibecheckcarclub.net">vibecheckcarclub.net</a><br>Progetto amatoriale non ufficiale, senza legami con Playground Games, Xbox Game Studios o Microsoft. Usalo a tuo rischio.</sub></p>
