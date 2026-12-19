@@ -1,56 +1,46 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="dark">
-<meta name="referrer" content="no-referrer">
-<meta name="description" content="Compare four ViBECHECK HUD mockups for Forza Horizon 6. Inspect the minimap, skill chain, drift radar and gauges.">
-<title>ViBECHECK · HUD tour</title>
-<link rel="stylesheet" href="tour.css">
-<script src="tour.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="See the nine changes to the standard ViBECHECK HUD in VML Lite 2.1 alpha for Forza Horizon 6.">
+  <title>ViBECHECK HUD guide · VML Lite 2.1 alpha</title>
+  <link rel="stylesheet" href="tour.css?v=219-1">
+  <script src="tour.js?v=219-1" defer></script>
 </head>
 <body>
 <main>
-<header>
-  <h1><span class="brand">ViBE<span>CHECK</span></span><span class="subhead">HUD tour</span></h1>
-  <div class="tools">
-    <button id="pins" aria-pressed="true" aria-label="Show HUD labels" title="Toggle HUD labels"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.25"/><circle class="dot" cx="12" cy="12" r="3.5"/></svg><span>Labels</span></button>
-    <button id="expand" aria-label="Enter fullscreen" title="Fullscreen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></svg></button>
+  <header>
+    <h1><span>ViBE<em>CHECK</em></span> HUD guide</h1>
+    <a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML#readme">Back to VML Lite <span aria-hidden="true">↗</span></a>
+  </header>
+  <div class="intro">
+    <p>Forza Horizon 6 <span>·</span> Standard HUD <span>·</span> 2.1 alpha b219</p>
+    <p id="instruction" hidden>Hover or tap a number for a closer look.</p>
   </div>
-</header>
-<section id="viewer" aria-label="HUD mockups" aria-roledescription="carousel">
-  <div id="scene">
-    <img id="art" src="assets/convoy.jpg" alt="Black Soarer between JosheyJenkins up ahead and imstarchaser’s GReddy Nissan to the right on the coast at sunset." width="1942" height="809">
-    <div id="sparks" aria-hidden="true"></div>
-    <div id="spots"></div>
-  </div>
-  <aside id="hint" role="tooltip" hidden>
-    <div id="detail" aria-hidden="true"></div>
-    <div id="explain"><b id="what"></b><span id="how"></span></div>
-  </aside>
-</section>
-<nav aria-label="Choose a layout">
-  <button id="prev" class="arrow" aria-label="Previous layout"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 5-7 7 7 7"/></svg></button>
-  <div id="tabs">
-    <button aria-pressed="true"><span>01</span>Convoy</button>
-    <button aria-pressed="false"><span>02</span>Road ahead</button>
-    <button aria-pressed="false"><span>03</span>Drift</button>
-    <button aria-pressed="false"><span>04</span>Cruise</button>
-  </div>
-  <button id="next" class="arrow" aria-label="Next layout"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 5 7 7-7 7"/></svg></button>
-</nav>
-<div id="summary">
-  <p id="caption" aria-live="polite">Three drivers, one route. Watch the radar as the white GReddy Nissan closes in.</p>
-  <span class="pointer">Hover or select a number for a closer look.</span>
-  <span class="touch">Tap a label below for a closer look. Swipe to switch layouts.</span>
-</div>
-<div id="legend" aria-label="HUD details"></div>
-<noscript>Enable JavaScript to compare layouts and inspect the HUD.</noscript>
-<footer>
-  <span>* Mockups based on the in-game HUD. Layout and effects may vary.</span>
-  <div><a id="full" href="assets/convoy.jpg">Full size</a><a href="https://github.com/madvillainwill/ViBECHECK-MOD-LOADER-VML#readme">VML Lite on GitHub ↗</a></div>
-</footer>
+  <figure>
+    <div id="scene">
+      <img id="art" src="assets/guide.png" alt="Nine numbered HUD changes around the black Soarer. JosheyJenkins leads into the turn and imstarchaser follows on the right in the white GReddy Nissan." width="1942" height="809">
+    </div>
+    <aside id="zoom" hidden aria-hidden="true">
+      <div id="crop"></div>
+      <div class="copy"><strong></strong><p></p></div>
+    </aside>
+    <figcaption>* HUD mockup. The numbers, outlines and corner logo are part of this guide.</figcaption>
+  </figure>
+  <ol aria-label="What changed in the standard HUD">
+    <li><b>Compass</b><span>A darker strip makes the heading easier to read. Violet marks north.</span></li>
+    <li><b>Convoy</b><span>The list sits above the map. A star marks the leader and your name stays bright white.</span></li>
+    <li><b>GPS and quick chat</b><span>VIBELINK GPS and FORZALINK COMMS line up in two matching rows above the map.</span></li>
+    <li><b>Minimap</b><span>Terrain shows through the roads. The violet arrow is you. Mint arrows mark your convoy.</span></li>
+    <li><b>Drift radar</b><span>The dial above the speedometer shows nearby cars. The teal arrow puts imstarchaser behind you on the right.</span></li>
+    <li><b>Gauges</b><span>One dial combines speed, gear and revs. Larger numbers sit clear of the thinner tick marks.</span></li>
+    <li><b>Name tags</b><span>White names and small teal pointers replace the large panels above convoy cars.</span></li>
+    <li><b>Skill feed</b><span>A dark outline keeps the chain score legible. Banking it leaves a trail of sparks.</span></li>
+    <li><b>Rear proximity</b><span>The white arc lights up on the side of the approaching car. It gets brighter as the gap closes.</span></li>
+  </ol>
 </main>
 </body>
 </html>
