@@ -1,10 +1,10 @@
 # HUD Maker
 
-[← Back to VHO](../README.md) · [Try it in your browser ↗](https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#customize)
+[← Back to VHO](README.md) · [Try it in your browser ↗](https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#customize)
 
 Open **HUD → Customize HUD**.
 
-![HUD Maker with the minimap selected](../images/app/maker.png)
+![HUD Maker with the minimap selected](images/app/maker.png)
 
 | Do this | To |
 | --- | --- |
