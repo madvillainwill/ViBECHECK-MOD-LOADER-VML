@@ -56,7 +56,7 @@
 <details>
 <summary><b>HUD Maker</b></summary>
 
-**HUD → Customize HUD.** Drag a piece to move it, scroll to resize it. **Save layout**, then **APPLY**. [More](docs/hud-maker.md) · [Try it in your browser ↗](https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#customize)
+**HUD → Customize HUD.** Drag a piece to move it, scroll to resize it. **Save layout**, then **APPLY**. [More](hud-maker.md) · [Try it in your browser ↗](https://madvillainwill.github.io/VHO-ViBECHECK-HORiZON-OVERHAUL/#customize)
 
 ![HUD Maker with the minimap selected](images/app/maker.png)
 
@@ -109,7 +109,7 @@ The docks, the airfield, the festival and the roads around 18 drift zones are re
 <details>
 <summary><b>Menus</b></summary>
 
-**GAME → Pause list** opens the pause menu and the garage as lists on the left. Settings and pop-ups are the game's own. **Stock menus** keeps all of the game's own. [More](docs/menus-and-boot.md)
+**GAME → Pause list** opens the pause menu and the garage as lists on the left. Settings and pop-ups are the game's own. **Stock menus** keeps all of the game's own. [More](menus-and-boot.md)
 
 ![The pause menu as a list on the left](images/set/pause-menu.jpg)
 
@@ -122,7 +122,7 @@ The docks, the airfield, the festival and the roads around 18 drift zones are re
 <details>
 <summary><b>Custom cars, loading screens and videos</b></summary>
 
-Everything here is under **CUSTOM**. [How to use your own files, with a video how-to](docs/custom.md)
+Everything here is under **CUSTOM**. [How to use your own files, with a video how-to](custom.md)
 
 ![The Custom tab with smoked tails, dark interiors, splash screen and loader icon](images/app/custom.png)
 
@@ -214,7 +214,7 @@ These FH6 mods inspired my first changes to the game. Thanks to their creators f
 | [No Transmission Whine](https://www.nexusmods.com/forzahorizon6/mods/97) | TheCordisDie |
 | [Quick Wheelspins](https://www.nexusmods.com/forzahorizon6/mods/793) | Nelethor |
 
-How I built it: [map notes and UI reference](notes/README.md) · [colors, effects and animations (PDF)](notes/interface-reference.pdf) · [Python tools](tools/README.md)
+How I built it: [map notes and UI reference](notes/README.md) · [colors, effects and animations (PDF)](notes/interface-reference.pdf) · [Python tools](../tools/README.md)
 
 </details>
 
