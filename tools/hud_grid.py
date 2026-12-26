@@ -2,7 +2,7 @@
 loud ("pad everything 1 line", "line up with row 4") and mean the same thing on every screen.
 
 Why lines and not pixels: the HUD is laid out in game units, S = k * min(W/1920, H/1080) px per unit
-(notes/layout.md). On any 16:9-or-wider screen the HUD is always 1080/k units tall, so a spot measured in
+(docs/notes/layout.md). On any 16:9-or-wider screen the HUD is always 1080/k units tall, so a spot measured in
 units from the bottom-left corner lands in the same place on every such screen; only the width changes with aspect.
 
   LINE  = 12 units   (11.7 px at 3840x1600 / 66% HUD, 7.9 px at 1080p, 5.3 px at 720p)

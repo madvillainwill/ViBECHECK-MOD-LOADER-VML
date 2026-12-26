@@ -43,7 +43,7 @@ The UI and map textures are `swatchbin` files holding BC7 or BC1 blocks.
 
 | Tool | What it does |
 |---|---|
-| `hud_grid.py` | The HUD grid (one line = 12 game units from the screen corners): prints where each piece sits in lines and draws the grid over a screenshot or a blank screen at several resolutions. See [notes/grid.md](../notes/grid.md) and [notes/layout.md](../notes/layout.md). |
+| `hud_grid.py` | The HUD grid (one line = 12 game units from the screen corners): prints where each piece sits in lines and draws the grid over a screenshot or a blank screen at several resolutions. See [notes/grid.md](../docs/notes/grid.md) and [notes/layout.md](../docs/notes/layout.md). |
 
 ## Validator
 
