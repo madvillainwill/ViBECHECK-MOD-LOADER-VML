@@ -63,9 +63,9 @@
 <details>
 <summary><b>ほかのページ（英語）</b></summary>
 
-- [HUD Maker](../docs/hud-maker.md)
-- [メニュー](../docs/menus-and-boot.md)
-- [自分の画面、アイコン、動画](../docs/custom.md)
+- [HUD Maker](../hud-maker.md)
+- [メニュー](../menus-and-boot.md)
+- [自分の画面、アイコン、動画](../custom.md)
 - [変更履歴](../CHANGELOG.md)
 - [README](../README.md)
 

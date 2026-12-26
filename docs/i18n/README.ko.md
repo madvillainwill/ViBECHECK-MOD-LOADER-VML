@@ -63,9 +63,9 @@
 <details>
 <summary><b>다른 페이지(영어)</b></summary>
 
-- [HUD Maker](../docs/hud-maker.md)
-- [메뉴](../docs/menus-and-boot.md)
-- [내 화면, 아이콘, 영상](../docs/custom.md)
+- [HUD Maker](../hud-maker.md)
+- [메뉴](../menus-and-boot.md)
+- [내 화면, 아이콘, 영상](../custom.md)
 - [변경 기록](../CHANGELOG.md)
 - [README](../README.md)
 

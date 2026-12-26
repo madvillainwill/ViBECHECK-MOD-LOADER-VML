@@ -63,9 +63,9 @@
 <details>
 <summary><b>更多页面（英文）</b></summary>
 
-- [HUD Maker](../docs/hud-maker.md)
-- [菜单](../docs/menus-and-boot.md)
-- [自己的画面、图标和视频](../docs/custom.md)
+- [HUD Maker](../hud-maker.md)
+- [菜单](../menus-and-boot.md)
+- [自己的画面、图标和视频](../custom.md)
 - [更新日志](../CHANGELOG.md)
 - [README](../README.md)
 

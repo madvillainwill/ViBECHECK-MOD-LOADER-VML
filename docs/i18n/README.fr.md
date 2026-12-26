@@ -63,9 +63,9 @@
 <details>
 <summary><b>Autres pages (en anglais)</b></summary>
 
-- [HUD Maker](../docs/hud-maker.md)
-- [Menus](../docs/menus-and-boot.md)
-- [Vos propres écrans, icônes et vidéos](../docs/custom.md)
+- [HUD Maker](../hud-maker.md)
+- [Menus](../menus-and-boot.md)
+- [Vos propres écrans, icônes et vidéos](../custom.md)
 - [Journal des changements](../CHANGELOG.md)
 - [README](../README.md)
 

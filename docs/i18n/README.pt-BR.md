@@ -63,9 +63,9 @@
 <details>
 <summary><b>Mais páginas (em inglês)</b></summary>
 
-- [HUD Maker](../docs/hud-maker.md)
-- [Menus](../docs/menus-and-boot.md)
-- [Suas próprias telas, ícones e vídeos](../docs/custom.md)
+- [HUD Maker](../hud-maker.md)
+- [Menus](../menus-and-boot.md)
+- [Suas próprias telas, ícones e vídeos](../custom.md)
 - [Registro de mudanças](../CHANGELOG.md)
 - [README](../README.md)
 
