@@ -1,6 +1,6 @@
 # Map and navigation
 
-_This page covers an earlier map layout. For the latest build see [current minimap options](../docs/hud-maker.md#minimap)._
+_This page covers an earlier map layout. For the latest build see [current minimap options](../hud-maker.md)._
 
 This is the full teardown of the map side of the VHO HUD. Every file I ship for the minimap, the navi rows, the compass, the car icons, the road colours, the convoy list, the convoy join card and the drift radar is compared here against the stock file it replaces. Nothing is summarised away: every block the diff finds is a row in a table below.
 

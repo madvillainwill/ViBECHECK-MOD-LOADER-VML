@@ -1,6 +1,6 @@
 # Gauges and feeds
 
-_These gauges predate the current HUD. For the latest build see [the current car and score layout](../docs/hud-maker.md#car-and-score)._
+_These gauges predate the current HUD. For the latest build see [the current car and score layout](../hud-maker.md)._
 
 This page covers the parts of the VHO HUD that sit around your car and your score:
 
