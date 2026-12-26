@@ -63,7 +63,7 @@ Turn them on under **GAME → Tree menus**. Pick something and the next level fo
 
 **Your own screens**
 
-Bring your own splash screen, loader icon, loading pictures, loading video and menu video. [How to](docs/custom.md)
+Bring your own splash screen, loader icon, loading pictures, loading video and menu video. [How to](custom.md)
 
 Without them, loading is just the small loader on black.
 
